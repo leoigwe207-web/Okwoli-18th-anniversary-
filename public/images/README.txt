@@ -1,0 +1,1 @@
+Place the five supplied couple photographs in this folder with these filenames: wedding.jpg, early-years.jpg, travel.jpg, airplane.jpg, beach.jpg. The invitation artwork is used as the visual design reference and does not need to appear as a photo.
