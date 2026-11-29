@@ -3,11 +3,11 @@
 import { useEffect, useRef, useState } from "react";
 
 const memories = [
-  { src: "/images/wedding.jpg", alt: "The couple on their wedding day", caption: "Where forever began", year: "2008" },
-  { src: "/images/early-years.jpg", alt: "A memory from the early years", caption: "Growing together", year: "The journey" },
-  { src: "/images/travel.jpg", alt: "The couple enjoying a day together", caption: "The joy of every season", year: "Along the way" },
-  { src: "/images/airplane.jpg", alt: "A photograph together while travelling", caption: "Every journey, side by side", year: "Adventures" },
-  { src: "/images/beach.jpg", alt: "The couple together by the beach", caption: "Still choosing each other", year: "Today" },
+  { src: "/IMG-20261129-WA0007.jpg", alt: "The couple on their wedding day", caption: "Where forever began", year: "2008" },
+  { src: "/IMG-20261129-WA0010.jpg", alt: "A memory from the early years", caption: "Growing together", year: "The journey" },
+  { src: "/IMG-20261129-WA0011.jpg", alt: "The couple enjoying a day together", caption: "The joy of every season", year: "Along the way" },
+  { src: "/IMG-20261129-WA0012.jpg", alt: "A photograph together while travelling", caption: "Every journey, side by side", year: "Adventures" },
+  { src: "/IMG-20261129-WA0013.jpg", alt: "The couple together by the beach", caption: "Still choosing each other", year: "Today" },
 ];
 
 function MusicButton() {
@@ -67,7 +67,7 @@ export default function Home() {
       <p className="couple">Mr. Okwoli Eugene Okechukwu<br/><i>&</i><br/>Mrs. Ezeudo Chinenye Emmanuella</p>
       <p className="hero-date">29 NOVEMBER 2026</p>
       <a className="discover" href="#story">DISCOVER THEIR STORY <span>↓</span></a>
-      <div className="hero-photo"><img src="/images/wedding.jpg" alt="The Okwolis on their wedding day"/><span className="photo-note">A promise that became forever</span></div>
+      <div className="hero-photo"><img src="/IMG-20261129-WA0007.jpg" alt="The Okwolis on their wedding day"/><span className="photo-note">A promise that became forever</span></div>
     </section>
     <section className="intro section" id="story">
       <p className="eyebrow">A LOVE THAT KEEPS GROWING</p>
